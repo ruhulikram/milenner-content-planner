@@ -5,12 +5,20 @@
             <div class="flex">
                 <!-- Logo -->
                 <div class="shrink-0 flex items-center">
-                    <a href="{{ route('dashboard') }}" class="flex items-center gap-2">
-                        <div
-                            class="w-9 h-9 bg-gradient-to-br from-indigo-600 to-purple-600 rounded-lg flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">M</span>
-                        </div>
-                        <span class="hidden sm:block text-xl font-bold text-gray-800">Milenner</span>
+                    <a href="{{ route('dashboard') }}" class="flex items-center gap-2.5 group">
+                        <svg class="w-9 h-9 transition-transform group-hover:scale-105" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="navBrandGrad" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3a70c5" />
+                                    <stop offset="0.6" stop-color="#4f46e5" />
+                                    <stop offset="1" stop-color="#7c3aed" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="2" y="2" width="40" height="40" rx="11" fill="url(#navBrandGrad)"/>
+                            <path d="M11 30V15L22 24L33 15V30" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="33" cy="13" r="3.5" fill="#d4e774"/>
+                        </svg>
+                        <span class="hidden sm:block text-xl font-extrabold tracking-tight text-gray-900">Milenner</span>
                     </a>
                 </div>
 
