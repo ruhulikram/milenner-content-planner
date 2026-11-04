@@ -56,6 +56,12 @@ Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer Anda:
    php artisan migrate:fresh --seed
    ```
 
+   **Akun Default (Seeder):**
+   | Role | Email | Password |
+   | :--- | :--- | :--- |
+   | **Admin** | `admin@milenner.com` | `password` |
+   | **User** | `user@milenner.com` | `password` |
+
 7. **Jalankan Aplikasi**
    Jalankan development server:
    ```bash
@@ -65,3 +71,6 @@ Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer Anda:
 
 ## Catatan
 Karena proyek ini masih **unfinished**, Anda mungkin akan menemukan beberapa fitur UI yang belum lengkap, route kosong, atau tombol yang belum responsif. Silakan kustomisasi atau lanjutkan pengerjaannya sesuai kebutuhan Anda.
+
+## Lisensi
+Proyek ini bersifat open-source di bawah [MIT License](LICENSE).
